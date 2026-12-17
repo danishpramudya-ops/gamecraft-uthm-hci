@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1024" viewBox="0 0 1440 1024" fill="none">
+  <title>HF-08 · Payment Status</title>
+  <rect x="0" y="0" width="1440" height="1024" fill="#0F1114"/>
+  <g id="Navbar">
+  <rect x="0" y="0" width="1440" height="80" fill="#0F1114" stroke="#413E3B" stroke-width="2"/>
+  <g id="Logo" transform="translate(80,20)">
+    <g transform="scale(2.3)"><g fill="#050A3C" transform="translate(0,2)"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#0A2769" transform="translate(0,1)"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#2665CB"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#81A1D7"><rect x="2" y="2" width="8" height="1"/><rect x="1" y="4" width="1" height="6"/><rect x="6" y="7" width="5" height="1"/></g><g fill="#E6D071"><rect x="13" y="1" width="1" height="3"/><rect x="12" y="2" width="3" height="1"/></g></g>
+  <text x="48" y="22" font-family="Pixelify Sans" font-size="24" font-weight="700" fill="#FFFFFF">GameCraft</text>
+  <text x="48" y="36" font-family="Pixelify Sans" font-size="10" font-weight="600" fill="#B8C2D9">EDUTOURISM @ UTHM</text>
+  </g>
+  <text x="520" y="45" font-family="Inter" font-size="15" font-weight="600" fill="#B8C2D9">Home</text>
+  <text x="620" y="45" font-family="Inter" font-size="15" font-weight="600" fill="#B8C2D9">Programme</text>
+  <rect x="731" y="22" width="100" height="36" fill="#1A1A23" stroke="#E6D071" stroke-width="2"/>
+  <text x="745" y="45" font-family="Inter" font-size="15" font-weight="600" fill="#E6D071">Sessions</text>
+  <text x="855" y="45" font-family="Inter" font-size="15" font-weight="600" fill="#B8C2D9">Organiser</text>
+  <text x="970" y="45" font-family="Inter" font-size="15" font-weight="600" fill="#B8C2D9">User Flow</text>
+  <rect x="1200" y="22" width="164" height="44" fill="#0F1114"/>
+  <rect x="1196" y="18" width="164" height="44" fill="#2665CB" stroke="#0F1114" stroke-width="2"/>
+  <text x="1278.0" y="46.0" font-family="Inter" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">Book a seat →</text>
+  </g>
+  <rect x="0" y="80" width="1440" height="834" fill="#27221F" stroke="#413E3B" stroke-width="2"/>
+  <line x1="64" y1="80" x2="64" y2="914" stroke="#2E281E" stroke-width="1"/>
+  <line x1="128" y1="80" x2="128" y2="914" stroke="#2E281E" stroke-width="1"/>
+  <line x1="192" y1="80" x2="192" y2="914" stroke="#2E281E" stroke-width="1"/>
+  <line x1="256" y1="80" x2="256" y2="914" stroke="#2E281E" stroke-width="1"/>
+  <line x1="320" y1="80" x2="320" y2="914" stroke="#2E281E" stroke-width="1"/>
+  <line x1="384" y1="80" x2="384" y2="914" stroke="#2E281E" stroke-width="1"/>
+  <line x1="448" y1="80" x2="448" y2="914" stroke="#2E281E" stroke-width="1"/>
+  <line x1="512" y1="80" x2="512" y2="914" stroke="#2E281E" stroke-width="1"/>
+  <line x1="576" y1="80" x2="576" y2="914" stroke="#2E281E" stroke-width="1"/>
+  <line x1="640" y1="80" x2="640" y2="914" stroke="#2E281E" stroke-width="1"/>
+  <line x1="704" y1="80" x2="704" y2="914" stroke="#2E281E" stroke-width="1"/>
+  <line x1="768" y1="80" x2="768" y2="914" stroke="#2E281E" stroke-width="1"/>
+  <line x1="832" y1="80" x2="832" y2="914" stroke="#2E281E" stroke-width="1"/>
+  <line x1="896" y1="80" x2="896" y2="914" stroke="#2E281E" stroke-width="1"/>
+  <line x1="960" y1="80" x2="960" y2="914" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1024" y1="80" x2="1024" y2="914" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1088" y1="80" x2="1088" y2="914" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1152" y1="80" x2="1152" y2="914" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1216" y1="80" x2="1216" y2="914" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1280" y1="80" x2="1280" y2="914" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1344" y1="80" x2="1344" y2="914" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1408" y1="80" x2="1408" y2="914" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="144" x2="1440" y2="144" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="208" x2="1440" y2="208" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="272" x2="1440" y2="272" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="336" x2="1440" y2="336" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="400" x2="1440" y2="400" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="464" x2="1440" y2="464" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="528" x2="1440" y2="528" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="592" x2="1440" y2="592" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="656" x2="1440" y2="656" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="720" x2="1440" y2="720" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="784" x2="1440" y2="784" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="848" x2="1440" y2="848" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="912" x2="1440" y2="912" stroke="#2E281E" stroke-width="1"/>
+  <text x="80" y="148" font-family="Pixelify Sans" font-size="16" font-weight="600" fill="#E6D071">SIMULATED TRANSACTION STATES · SUCCESS &amp; ERROR RECOVERY</text>
+  <text x="80" y="198" font-family="Pixelify Sans" font-size="42" font-weight="700" fill="#FFFFFF">Payment status</text>
+  <rect x="86" y="246" width="616" height="520" fill="#E6D071"/>
+  <rect x="80" y="240" width="616" height="520" fill="#1A1A23" stroke="#E6D071" stroke-width="2"/>
+  <rect x="112" y="276" width="177" height="28" fill="#336F1F"/>
+  <text x="200.5" y="295" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">PAYMENT CONFIRMED</text>
+  <text x="112" y="348" font-family="Pixelify Sans" font-size="34" font-weight="700" fill="#FFFFFF">Payment successful!</text>
+  <rect x="112" y="378" width="552" height="92" fill="#10240E" stroke="#509630" stroke-width="2"/>
+  <text x="134" y="412" font-family="Inter" font-size="15" font-weight="600" fill="#FFFFFF">Seats locked &amp; booking recorded</text>
+  <text x="134" y="440" font-family="Inter" font-size="13" font-weight="400" fill="#E3DAC4">Ref GC-2026-8450 (RM245 via FPX) logged in Organiser Dashboard.</text>
+  <rect x="116" y="516" width="320" height="48" fill="#0F1114"/>
+  <rect x="112" y="512" width="320" height="48" fill="#E6D071" stroke="#0F1114" stroke-width="2"/>
+  <text x="272.0" y="542.0" font-family="Inter" font-size="15" font-weight="600" fill="#0F1114" text-anchor="middle">Open E-Ticket &amp; Confirmation →</text>
+  <rect x="744" y="240" width="616" height="520" fill="#1A1A23" stroke="#B33F2E" stroke-width="2"/>
+  <rect x="776" y="276" width="249" height="28" fill="#B33F2E"/>
+  <text x="900.5" y="295" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">PAYMENT FAILED · RECOVERY</text>
+  <text x="776" y="348" font-family="Pixelify Sans" font-size="34" font-weight="700" fill="#FFFFFF">Authorization timed out</text>
+  <rect x="776" y="378" width="552" height="92" fill="#2B1311" stroke="#B33F2E" stroke-width="2"/>
+  <text x="798" y="412" font-family="Inter" font-size="15" font-weight="600" fill="#FFFFFF">Simulated gateway timeout (Code: FPX-408)</text>
+  <text x="798" y="440" font-family="Inter" font-size="13" font-weight="400" fill="#E3DAC4">No charge made. Form details saved &amp; 5 seats held for 15 minutes.</text>
+  <rect x="780" y="516" width="240" height="48" fill="#0F1114"/>
+  <rect x="776" y="512" width="240" height="48" fill="#2665CB" stroke="#0F1114" stroke-width="2"/>
+  <text x="896.0" y="542.0" font-family="Inter" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">Retry Payment →</text>
+  <rect x="1032" y="512" width="240" height="48" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <text x="1152.0" y="542.0" font-family="Inter" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">Change Method</text>
+  <g id="Footer">
+  <rect x="0" y="914" width="1440" height="110" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <g id="Logo" transform="translate(80,940)">
+    <g transform="scale(2.3)"><g fill="#050A3C" transform="translate(0,2)"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#0A2769" transform="translate(0,1)"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#2665CB"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#81A1D7"><rect x="2" y="2" width="8" height="1"/><rect x="1" y="4" width="1" height="6"/><rect x="6" y="7" width="5" height="1"/></g><g fill="#E6D071"><rect x="13" y="1" width="1" height="3"/><rect x="12" y="2" width="3" height="1"/></g></g>
+  <text x="48" y="22" font-family="Pixelify Sans" font-size="24" font-weight="700" fill="#FFFFFF">GameCraft</text>
+  <text x="48" y="36" font-family="Pixelify Sans" font-size="10" font-weight="600" fill="#B8C2D9">EDUTOURISM @ UTHM</text>
+  </g>
+  <text x="320" y="964" font-family="Inter" font-size="14" font-weight="500" fill="#B8C2D9">IsianPadu Studio, FSKTM, UTHM · Mon–Tue, 9.00 AM – 5.00 PM</text>
+  <text x="320" y="988" font-family="Inter" font-size="14" font-weight="500" fill="#E6D071">PIC: Mr. Muhammad Fakri Othman (07-9508974 / fakri@uthm.edu.my)</text>
+  <rect x="1010" y="954" width="84" height="28" fill="#393838"/>
+  <text x="1052.0" y="973" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">SDG 11</text>
+  <rect x="1104" y="954" width="84" height="28" fill="#393838"/>
+  <text x="1146.0" y="973" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">SDG 12</text>
+  <rect x="1198" y="954" width="84" height="28" fill="#336F1F"/>
+  <text x="1240.0" y="973" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">SDG 13</text>
+  <rect x="1292" y="954" width="84" height="28" fill="#336F1F"/>
+  <text x="1334.0" y="973" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">SDG 15</text>
+  </g>
+</svg>

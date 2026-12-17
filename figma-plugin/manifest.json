@@ -1,0 +1,11 @@
+{
+  "name": "GameCraft — Build 10 Hi-Fi Screens from Style Guide",
+  "id": "gamecraft-uthm-hci-hifi-builder",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": ["none"]
+  }
+}

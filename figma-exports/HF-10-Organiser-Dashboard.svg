@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080" fill="none">
+  <title>HF-10 · Organiser Dashboard</title>
+  <rect x="0" y="0" width="1440" height="1080" fill="#0F1114"/>
+  <g id="Navbar">
+  <rect x="0" y="0" width="1440" height="80" fill="#0F1114" stroke="#413E3B" stroke-width="2"/>
+  <g id="Logo" transform="translate(80,20)">
+    <g transform="scale(2.3)"><g fill="#050A3C" transform="translate(0,2)"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#0A2769" transform="translate(0,1)"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#2665CB"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#81A1D7"><rect x="2" y="2" width="8" height="1"/><rect x="1" y="4" width="1" height="6"/><rect x="6" y="7" width="5" height="1"/></g><g fill="#E6D071"><rect x="13" y="1" width="1" height="3"/><rect x="12" y="2" width="3" height="1"/></g></g>
+  <text x="48" y="22" font-family="Pixelify Sans" font-size="24" font-weight="700" fill="#FFFFFF">GameCraft</text>
+  <text x="48" y="36" font-family="Pixelify Sans" font-size="10" font-weight="600" fill="#B8C2D9">EDUTOURISM @ UTHM</text>
+  </g>
+  <text x="520" y="45" font-family="Inter" font-size="15" font-weight="600" fill="#B8C2D9">Home</text>
+  <text x="620" y="45" font-family="Inter" font-size="15" font-weight="600" fill="#B8C2D9">Programme</text>
+  <text x="745" y="45" font-family="Inter" font-size="15" font-weight="600" fill="#B8C2D9">Sessions</text>
+  <rect x="841" y="22" width="109" height="36" fill="#1A1A23" stroke="#E6D071" stroke-width="2"/>
+  <text x="855" y="45" font-family="Inter" font-size="15" font-weight="600" fill="#E6D071">Organiser</text>
+  <text x="970" y="45" font-family="Inter" font-size="15" font-weight="600" fill="#B8C2D9">User Flow</text>
+  <rect x="1200" y="22" width="164" height="44" fill="#0F1114"/>
+  <rect x="1196" y="18" width="164" height="44" fill="#2665CB" stroke="#0F1114" stroke-width="2"/>
+  <text x="1278.0" y="46.0" font-family="Inter" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">Book a seat →</text>
+  </g>
+  <rect x="0" y="80" width="1440" height="150" fill="#27221F" stroke="#413E3B" stroke-width="2"/>
+  <line x1="64" y1="80" x2="64" y2="230" stroke="#2E281E" stroke-width="1"/>
+  <line x1="128" y1="80" x2="128" y2="230" stroke="#2E281E" stroke-width="1"/>
+  <line x1="192" y1="80" x2="192" y2="230" stroke="#2E281E" stroke-width="1"/>
+  <line x1="256" y1="80" x2="256" y2="230" stroke="#2E281E" stroke-width="1"/>
+  <line x1="320" y1="80" x2="320" y2="230" stroke="#2E281E" stroke-width="1"/>
+  <line x1="384" y1="80" x2="384" y2="230" stroke="#2E281E" stroke-width="1"/>
+  <line x1="448" y1="80" x2="448" y2="230" stroke="#2E281E" stroke-width="1"/>
+  <line x1="512" y1="80" x2="512" y2="230" stroke="#2E281E" stroke-width="1"/>
+  <line x1="576" y1="80" x2="576" y2="230" stroke="#2E281E" stroke-width="1"/>
+  <line x1="640" y1="80" x2="640" y2="230" stroke="#2E281E" stroke-width="1"/>
+  <line x1="704" y1="80" x2="704" y2="230" stroke="#2E281E" stroke-width="1"/>
+  <line x1="768" y1="80" x2="768" y2="230" stroke="#2E281E" stroke-width="1"/>
+  <line x1="832" y1="80" x2="832" y2="230" stroke="#2E281E" stroke-width="1"/>
+  <line x1="896" y1="80" x2="896" y2="230" stroke="#2E281E" stroke-width="1"/>
+  <line x1="960" y1="80" x2="960" y2="230" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1024" y1="80" x2="1024" y2="230" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1088" y1="80" x2="1088" y2="230" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1152" y1="80" x2="1152" y2="230" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1216" y1="80" x2="1216" y2="230" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1280" y1="80" x2="1280" y2="230" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1344" y1="80" x2="1344" y2="230" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1408" y1="80" x2="1408" y2="230" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="144" x2="1440" y2="144" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="208" x2="1440" y2="208" stroke="#2E281E" stroke-width="1"/>
+  <rect x="80" y="112" width="402" height="28" fill="#E6D071"/>
+  <text x="281.0" y="131" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#0F1114" text-anchor="middle">ORGANISER VIEW · MR. MUHAMMAD FAKRI OTHMAN</text>
+  <text x="80" y="192" font-family="Pixelify Sans" font-size="38" font-weight="700" fill="#FFFFFF">GameCraft Organiser Dashboard</text>
+  <rect x="1024" y="138" width="156" height="44" fill="#0F1114"/>
+  <rect x="1020" y="134" width="156" height="44" fill="#E6D071" stroke="#0F1114" stroke-width="2"/>
+  <text x="1098.0" y="162.0" font-family="Inter" font-size="15" font-weight="600" fill="#0F1114" text-anchor="middle">Export CSV</text>
+  <rect x="1196" y="138" width="168" height="44" fill="#0F1114"/>
+  <rect x="1192" y="134" width="168" height="44" fill="#2665CB" stroke="#0F1114" stroke-width="2"/>
+  <text x="1276.0" y="162.0" font-family="Inter" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">+ New Booking</text>
+  <rect x="80" y="264" width="304" height="132" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <text x="102" y="298" font-family="Pixelify Sans" font-size="14" font-weight="600" fill="#B8C2D9">TOTAL BOOKINGS</text>
+  <text x="102" y="360" font-family="Pixelify Sans" font-size="44" font-weight="700" fill="#FFFFFF">5</text>
+  <rect x="404" y="264" width="304" height="132" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <text x="426" y="298" font-family="Pixelify Sans" font-size="14" font-weight="600" fill="#B8C2D9">CONFIRMED SEATS</text>
+  <text x="426" y="360" font-family="Pixelify Sans" font-size="44" font-weight="700" fill="#E6D071">23</text>
+  <rect x="728" y="264" width="304" height="132" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <text x="750" y="298" font-family="Pixelify Sans" font-size="14" font-weight="600" fill="#B8C2D9">EST. REVENUE</text>
+  <text x="750" y="360" font-family="Pixelify Sans" font-size="44" font-weight="700" fill="#FFFFFF">RM1,733</text>
+  <rect x="1052" y="264" width="304" height="132" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <text x="1074" y="298" font-family="Pixelify Sans" font-size="14" font-weight="600" fill="#B8C2D9">PENDING</text>
+  <text x="1074" y="360" font-family="Pixelify Sans" font-size="44" font-weight="700" fill="#E6D071">1</text>
+  <text x="80" y="452" font-family="Pixelify Sans" font-size="28" font-weight="700" fill="#FFFFFF">Participant &amp; School Bookings</text>
+  <rect x="80" y="474" width="1280" height="412" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <rect x="80" y="474" width="1280" height="48" fill="#0F1114" stroke="#413E3B" stroke-width="2"/>
+  <text x="104" y="504" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#E6D071">REF</text>
+  <text x="260" y="504" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#E6D071">CONTACT / SCHOOL</text>
+  <text x="610" y="504" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#E6D071">SESSION</text>
+  <text x="840" y="504" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#E6D071">CATEGORY</text>
+  <text x="990" y="504" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#E6D071">SEATS</text>
+  <text x="1076" y="504" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#E6D071">TOTAL</text>
+  <text x="1190" y="504" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#E6D071">STATUS</text>
+  <line x1="80" y1="522" x2="1360" y2="522" stroke="#413E3B" stroke-width="1"/>
+  <text x="104" y="564" font-family="Pixelify Sans" font-size="15" font-weight="700" fill="#FFFFFF">GC-2026-8450</text>
+  <text x="260" y="564" font-family="Inter" font-size="14" font-weight="600" fill="#FFFFFF">Cikgu Aisyah · SMK Seri Gading</text>
+  <text x="610" y="564" font-family="Inter" font-size="13" font-weight="400" fill="#B8C2D9">Mon 18 – Tue 19 Jan 2027</text>
+  <text x="840" y="564" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#B8C2D9">SCHOOL</text>
+  <text x="1005" y="564" font-family="Inter" font-size="15" font-weight="700" fill="#FFFFFF">5</text>
+  <text x="1076" y="564" font-family="Inter" font-size="15" font-weight="700" fill="#E6D071">RM245</text>
+  <rect x="1190" y="544" width="105" height="28" fill="#336F1F"/>
+  <text x="1242.5" y="563" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">CONFIRMED</text>
+  <line x1="80" y1="592" x2="1360" y2="592" stroke="#413E3B" stroke-width="1"/>
+  <text x="104" y="634" font-family="Pixelify Sans" font-size="15" font-weight="700" fill="#FFFFFF">GC-2026-8412</text>
+  <text x="260" y="634" font-family="Inter" font-size="14" font-weight="600" fill="#FFFFFF">Pn. Nurul Huda · SMK Batu Pahat</text>
+  <text x="610" y="634" font-family="Inter" font-size="13" font-weight="400" fill="#B8C2D9">Mon 18 – Tue 19 Jan 2027</text>
+  <text x="840" y="634" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#B8C2D9">SCHOOL</text>
+  <text x="1005" y="634" font-family="Inter" font-size="15" font-weight="700" fill="#FFFFFF">12</text>
+  <text x="1076" y="634" font-family="Inter" font-size="15" font-weight="700" fill="#E6D071">RM588</text>
+  <rect x="1190" y="614" width="105" height="28" fill="#336F1F"/>
+  <text x="1242.5" y="633" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">CONFIRMED</text>
+  <line x1="80" y1="662" x2="1360" y2="662" stroke="#413E3B" stroke-width="1"/>
+  <text x="104" y="704" font-family="Pixelify Sans" font-size="15" font-weight="700" fill="#FFFFFF">GC-2026-8419</text>
+  <text x="260" y="704" font-family="Inter" font-size="14" font-weight="600" fill="#FFFFFF">Amirul Hakim · Individual</text>
+  <text x="610" y="704" font-family="Inter" font-size="13" font-weight="400" fill="#B8C2D9">Mon 1 – Tue 2 Feb 2027</text>
+  <text x="840" y="704" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#B8C2D9">LOCAL</text>
+  <text x="1005" y="704" font-family="Inter" font-size="15" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="1076" y="704" font-family="Inter" font-size="15" font-weight="700" fill="#E6D071">RM198</text>
+  <rect x="1190" y="684" width="105" height="28" fill="#336F1F"/>
+  <text x="1242.5" y="703" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">CONFIRMED</text>
+  <line x1="80" y1="732" x2="1360" y2="732" stroke="#413E3B" stroke-width="1"/>
+  <text x="104" y="774" font-family="Pixelify Sans" font-size="15" font-weight="700" fill="#FFFFFF">GC-2026-8425</text>
+  <text x="260" y="774" font-family="Inter" font-size="14" font-weight="600" fill="#FFFFFF">Dr. Kenji · Kyushu Tech</text>
+  <text x="610" y="774" font-family="Inter" font-size="13" font-weight="400" fill="#B8C2D9">Mon 1 – Tue 2 Feb 2027</text>
+  <text x="840" y="774" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#B8C2D9">INT'L</text>
+  <text x="1005" y="774" font-family="Inter" font-size="15" font-weight="700" fill="#FFFFFF">4</text>
+  <text x="1076" y="774" font-family="Inter" font-size="15" font-weight="700" fill="#E6D071">USD156</text>
+  <rect x="1190" y="754" width="105" height="28" fill="#336F1F"/>
+  <text x="1242.5" y="773" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">CONFIRMED</text>
+  <line x1="80" y1="802" x2="1360" y2="802" stroke="#413E3B" stroke-width="1"/>
+  <text x="104" y="844" font-family="Pixelify Sans" font-size="15" font-weight="700" fill="#FFFFFF">GC-2026-8431</text>
+  <text x="260" y="844" font-family="Inter" font-size="14" font-weight="600" fill="#FFFFFF">En. Farhan · MRSM Batu Pahat</text>
+  <text x="610" y="844" font-family="Inter" font-size="13" font-weight="400" fill="#B8C2D9">Mon 1 – Tue 2 Mar 2027</text>
+  <text x="840" y="844" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#B8C2D9">SCHOOL</text>
+  <text x="1005" y="844" font-family="Inter" font-size="15" font-weight="700" fill="#FFFFFF">8</text>
+  <text x="1076" y="844" font-family="Inter" font-size="15" font-weight="700" fill="#E6D071">RM392</text>
+  <rect x="1190" y="824" width="87" height="28" fill="#E6D071"/>
+  <text x="1233.5" y="843" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#0F1114" text-anchor="middle">PENDING</text>
+  <g id="Footer">
+  <rect x="0" y="970" width="1440" height="110" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <g id="Logo" transform="translate(80,996)">
+    <g transform="scale(2.3)"><g fill="#050A3C" transform="translate(0,2)"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#0A2769" transform="translate(0,1)"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#2665CB"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#81A1D7"><rect x="2" y="2" width="8" height="1"/><rect x="1" y="4" width="1" height="6"/><rect x="6" y="7" width="5" height="1"/></g><g fill="#E6D071"><rect x="13" y="1" width="1" height="3"/><rect x="12" y="2" width="3" height="1"/></g></g>
+  <text x="48" y="22" font-family="Pixelify Sans" font-size="24" font-weight="700" fill="#FFFFFF">GameCraft</text>
+  <text x="48" y="36" font-family="Pixelify Sans" font-size="10" font-weight="600" fill="#B8C2D9">EDUTOURISM @ UTHM</text>
+  </g>
+  <text x="320" y="1020" font-family="Inter" font-size="14" font-weight="500" fill="#B8C2D9">IsianPadu Studio, FSKTM, UTHM · Mon–Tue, 9.00 AM – 5.00 PM</text>
+  <text x="320" y="1044" font-family="Inter" font-size="14" font-weight="500" fill="#E6D071">PIC: Mr. Muhammad Fakri Othman (07-9508974 / fakri@uthm.edu.my)</text>
+  <rect x="1010" y="1010" width="84" height="28" fill="#393838"/>
+  <text x="1052.0" y="1029" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">SDG 11</text>
+  <rect x="1104" y="1010" width="84" height="28" fill="#393838"/>
+  <text x="1146.0" y="1029" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">SDG 12</text>
+  <rect x="1198" y="1010" width="84" height="28" fill="#336F1F"/>
+  <text x="1240.0" y="1029" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">SDG 13</text>
+  <rect x="1292" y="1010" width="84" height="28" fill="#336F1F"/>
+  <text x="1334.0" y="1029" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">SDG 15</text>
+  </g>
+</svg>

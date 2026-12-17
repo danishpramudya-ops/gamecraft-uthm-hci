@@ -1,0 +1,60 @@
+/* GameCraft — EduTourism @ UTHM Design Tokens
+ * Extracted directly from Figma file 0ZUE1hd26gOz9RKqMC4885 (Page 80:72 · MAIN DESIGN · SYLE GUIDE)
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Pixelify+Sans:wght@500;600;700&display=swap');
+
+:root {
+  /* Latar · gelap ala editor */
+  --gc-ink-950: #0f1114;
+  --gc-ink-900: #1a1a23;
+  --gc-umber-900: #27221f;
+  --gc-umber-800: #2e281e;
+  --gc-umber-700: #3e3937;
+
+  /* Surface & garis */
+  --gc-asphalt-700: #393838;
+  --gc-asphalt-600: #413e3b;
+  --gc-steel-400: #627498;
+
+  /* Cobalt · warna utama */
+  --gc-cobalt-950: #050a3c;
+  --gc-cobalt-800: #0a2769;
+  --gc-cobalt-600: #114aa7;
+  --gc-cobalt-500: #2665cb;
+  --gc-cobalt-300: #81a1d7;
+  --gc-cobalt-100: #b8c2d9;
+
+  /* Status & aksen */
+  --gc-grass-700: #336f1f;
+  --gc-grass-500: #509630;
+  --gc-grass-300: #93bb7d;
+  --gc-curb-red: #b33f2e;
+  --gc-curb-cream: #e3dac4;
+  --gc-gold-400: #e6d071;
+  --gc-base-white: #ffffff;
+
+  /* Fonts */
+  --gc-font-pixel: 'Pixelify Sans', monospace;
+  --gc-font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Pixel Bevel & Hard Shadow Effects */
+  --gc-shadow-raised-blue: inset 0 2px 0 var(--gc-cobalt-300), inset 0 -4px 0 var(--gc-cobalt-800), 4px 4px 0 var(--gc-ink-950);
+  --gc-shadow-pressed: inset 0 3px 0 rgba(0, 0, 0, 0.45);
+  --gc-shadow-raised-gold: inset 0 2px 0 rgba(255, 255, 255, 0.55), inset 0 -4px 0 rgba(0, 0, 0, 0.28), 4px 4px 0 var(--gc-ink-950);
+  --gc-shadow-raised-surface: inset 0 2px 0 rgba(255, 255, 255, 0.07), inset 0 -4px 0 rgba(0, 0, 0, 0.35), 4px 4px 0 var(--gc-ink-950);
+  --gc-shadow-hard-gold: 6px 6px 0 var(--gc-gold-400);
+}
+
+/* Type Scale Utilities */
+.gc-display-xl { font-family: var(--gc-font-pixel); font-weight: 700; font-size: 64px; line-height: 72px; }
+.gc-display-l  { font-family: var(--gc-font-pixel); font-weight: 700; font-size: 48px; line-height: 56px; }
+.gc-h1         { font-family: var(--gc-font-pixel); font-weight: 600; font-size: 40px; line-height: 48px; }
+.gc-h2         { font-family: var(--gc-font-pixel); font-weight: 600; font-size: 32px; line-height: 40px; }
+.gc-h3         { font-family: var(--gc-font-pixel); font-weight: 500; font-size: 24px; line-height: 32px; }
+.gc-label-px   { font-family: var(--gc-font-pixel); font-weight: 500; font-size: 16px; line-height: 24px; text-transform: uppercase; }
+.gc-body-l     { font-family: var(--gc-font-sans);  font-weight: 400; font-size: 18px; line-height: 28px; }
+.gc-body-m     { font-family: var(--gc-font-sans);  font-weight: 400; font-size: 16px; line-height: 24px; }
+.gc-body-strong{ font-family: var(--gc-font-sans);  font-weight: 600; font-size: 16px; line-height: 24px; }
+.gc-button-txt { font-family: var(--gc-font-sans);  font-weight: 600; font-size: 16px; line-height: 24px; }
+.gc-caption    { font-family: var(--gc-font-sans);  font-weight: 500; font-size: 14px; line-height: 20px; }

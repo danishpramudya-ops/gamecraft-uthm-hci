@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1360" viewBox="0 0 1440 1360" fill="none">
+  <title>HF-02 · Programme Details</title>
+  <rect x="0" y="0" width="1440" height="1360" fill="#0F1114"/>
+  <g id="Navbar">
+  <rect x="0" y="0" width="1440" height="80" fill="#0F1114" stroke="#413E3B" stroke-width="2"/>
+  <g id="Logo" transform="translate(80,20)">
+    <g transform="scale(2.3)"><g fill="#050A3C" transform="translate(0,2)"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#0A2769" transform="translate(0,1)"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#2665CB"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#81A1D7"><rect x="2" y="2" width="8" height="1"/><rect x="1" y="4" width="1" height="6"/><rect x="6" y="7" width="5" height="1"/></g><g fill="#E6D071"><rect x="13" y="1" width="1" height="3"/><rect x="12" y="2" width="3" height="1"/></g></g>
+  <text x="48" y="22" font-family="Pixelify Sans" font-size="24" font-weight="700" fill="#FFFFFF">GameCraft</text>
+  <text x="48" y="36" font-family="Pixelify Sans" font-size="10" font-weight="600" fill="#B8C2D9">EDUTOURISM @ UTHM</text>
+  </g>
+  <text x="520" y="45" font-family="Inter" font-size="15" font-weight="600" fill="#B8C2D9">Home</text>
+  <rect x="606" y="22" width="109" height="36" fill="#1A1A23" stroke="#E6D071" stroke-width="2"/>
+  <text x="620" y="45" font-family="Inter" font-size="15" font-weight="600" fill="#E6D071">Programme</text>
+  <text x="745" y="45" font-family="Inter" font-size="15" font-weight="600" fill="#B8C2D9">Sessions</text>
+  <text x="855" y="45" font-family="Inter" font-size="15" font-weight="600" fill="#B8C2D9">Organiser</text>
+  <text x="970" y="45" font-family="Inter" font-size="15" font-weight="600" fill="#B8C2D9">User Flow</text>
+  <rect x="1200" y="22" width="164" height="44" fill="#0F1114"/>
+  <rect x="1196" y="18" width="164" height="44" fill="#2665CB" stroke="#0F1114" stroke-width="2"/>
+  <text x="1278.0" y="46.0" font-family="Inter" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">Book a seat →</text>
+  </g>
+  <rect x="0" y="80" width="1440" height="220" fill="#27221F" stroke="#413E3B" stroke-width="2"/>
+  <line x1="64" y1="80" x2="64" y2="300" stroke="#2E281E" stroke-width="1"/>
+  <line x1="128" y1="80" x2="128" y2="300" stroke="#2E281E" stroke-width="1"/>
+  <line x1="192" y1="80" x2="192" y2="300" stroke="#2E281E" stroke-width="1"/>
+  <line x1="256" y1="80" x2="256" y2="300" stroke="#2E281E" stroke-width="1"/>
+  <line x1="320" y1="80" x2="320" y2="300" stroke="#2E281E" stroke-width="1"/>
+  <line x1="384" y1="80" x2="384" y2="300" stroke="#2E281E" stroke-width="1"/>
+  <line x1="448" y1="80" x2="448" y2="300" stroke="#2E281E" stroke-width="1"/>
+  <line x1="512" y1="80" x2="512" y2="300" stroke="#2E281E" stroke-width="1"/>
+  <line x1="576" y1="80" x2="576" y2="300" stroke="#2E281E" stroke-width="1"/>
+  <line x1="640" y1="80" x2="640" y2="300" stroke="#2E281E" stroke-width="1"/>
+  <line x1="704" y1="80" x2="704" y2="300" stroke="#2E281E" stroke-width="1"/>
+  <line x1="768" y1="80" x2="768" y2="300" stroke="#2E281E" stroke-width="1"/>
+  <line x1="832" y1="80" x2="832" y2="300" stroke="#2E281E" stroke-width="1"/>
+  <line x1="896" y1="80" x2="896" y2="300" stroke="#2E281E" stroke-width="1"/>
+  <line x1="960" y1="80" x2="960" y2="300" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1024" y1="80" x2="1024" y2="300" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1088" y1="80" x2="1088" y2="300" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1152" y1="80" x2="1152" y2="300" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1216" y1="80" x2="1216" y2="300" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1280" y1="80" x2="1280" y2="300" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1344" y1="80" x2="1344" y2="300" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1408" y1="80" x2="1408" y2="300" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="144" x2="1440" y2="144" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="208" x2="1440" y2="208" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="272" x2="1440" y2="272" stroke="#2E281E" stroke-width="1"/>
+  <rect x="80" y="116" width="357" height="28" fill="#2665CB"/>
+  <text x="258.5" y="135" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">PROGRAMME DETAILS · SYLLABUS &amp; POLICY</text>
+  <text x="80" y="192" font-family="Pixelify Sans" font-size="40" font-weight="700" fill="#FFFFFF">GameCraft: A Beginner's Journey into Unity</text>
+  <text x="80" y="232" font-family="Inter" font-size="17" font-weight="400" fill="#B8C2D9">2-day hands-on workshop at IsianPadu Studio, FSKTM (Monday – Tuesday, 9.00 AM – 5.00 PM).</text>
+  <rect x="1140" y="170" width="224" height="48" fill="#0F1114"/>
+  <rect x="1136" y="166" width="224" height="48" fill="#2665CB" stroke="#0F1114" stroke-width="2"/>
+  <text x="1248.0" y="196.0" font-family="Inter" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">Choose a session →</text>
+  <rect x="80" y="344" width="628" height="300" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <rect x="104" y="368" width="159" height="28" fill="#E6D071"/>
+  <text x="183.5" y="387" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#0F1114" text-anchor="middle">DAY 01 · MONDAY</text>
+  <text x="104" y="434" font-family="Pixelify Sans" font-size="24" font-weight="600" fill="#FFFFFF">Unity Foundations &amp; Game Objects</text>
+  <text x="104" y="474" font-family="Inter" font-size="15" font-weight="400" fill="#B8C2D9">• 09:00 · Welcome &amp; Unity Learn tutorials</text>
+  <text x="104" y="512" font-family="Inter" font-size="15" font-weight="400" fill="#B8C2D9">• 10:45 · Unity Editor, Scene &amp; Hierarchy</text>
+  <text x="104" y="550" font-family="Inter" font-size="15" font-weight="400" fill="#B8C2D9">• 14:00 · Creating &amp; manipulating game objects</text>
+  <text x="104" y="588" font-family="Inter" font-size="15" font-weight="400" fill="#B8C2D9">• 15:45 · Level blocking &amp; digital tourism</text>
+  <rect x="732" y="344" width="628" height="300" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <rect x="756" y="368" width="168" height="28" fill="#2665CB"/>
+  <text x="840.0" y="387" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">DAY 02 · TUESDAY</text>
+  <text x="756" y="434" font-family="Pixelify Sans" font-size="24" font-weight="600" fill="#FFFFFF">Movement, Assets &amp; Showcase</text>
+  <text x="756" y="474" font-family="Inter" font-size="15" font-weight="400" fill="#B8C2D9">• 09:00 · Character movement &amp; control scripts</text>
+  <text x="756" y="512" font-family="Inter" font-size="15" font-weight="400" fill="#B8C2D9">• 11:15 · Importing &amp; using curated assets</text>
+  <text x="756" y="550" font-family="Inter" font-size="15" font-weight="400" fill="#B8C2D9">• 14:00 · Playtesting &amp; debugging prototype</text>
+  <text x="756" y="588" font-family="Inter" font-size="15" font-weight="400" fill="#B8C2D9">• 16:00 · Showcase &amp; UTHM Certificate</text>
+  <rect x="80" y="676" width="628" height="250" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <text x="104" y="712" font-family="Pixelify Sans" font-size="16" font-weight="600" fill="#E6D071">EXPECTED OUTCOMES</text>
+  <text x="104" y="754" font-family="Inter" font-size="15" font-weight="500" fill="#FFFFFF">✓ Understand full game development pipeline</text>
+  <text x="104" y="792" font-family="Inter" font-size="15" font-weight="500" fill="#FFFFFF">✓ Create a simple functional game prototype</text>
+  <text x="104" y="830" font-family="Inter" font-size="15" font-weight="500" fill="#FFFFFF">✓ Develop basic problem-solving &amp; coding skills</text>
+  <text x="104" y="868" font-family="Inter" font-size="15" font-weight="500" fill="#FFFFFF">✓ Gain insight into digital tourism applications</text>
+  <rect x="732" y="676" width="628" height="250" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <text x="756" y="712" font-family="Pixelify Sans" font-size="16" font-weight="600" fill="#93BB7D">INCLUDED ON CAMPUS</text>
+  <text x="756" y="754" font-family="Inter" font-size="15" font-weight="500" fill="#FFFFFF">✓ Full access to Unity Editor (IsianPadu Studio)</text>
+  <text x="756" y="792" font-family="Inter" font-size="15" font-weight="500" fill="#FFFFFF">✓ All necessary game assets &amp; starter materials</text>
+  <text x="756" y="830" font-family="Inter" font-size="15" font-weight="500" fill="#FFFFFF">✓ Training modules and step-by-step guides</text>
+  <text x="756" y="868" font-family="Inter" font-size="15" font-weight="500" fill="#FFFFFF">✓ Official UTHM Certificate of Participation</text>
+  <rect x="80" y="960" width="1280" height="120" fill="#0A1433" stroke="#2665CB" stroke-width="2"/>
+  <text x="108" y="998" font-family="Inter" font-size="16" font-weight="600" fill="#FFFFFF">Transparent Eligibility &amp; Cancellation Policy (Solving Brochure Gaps)</text>
+  <text x="108" y="1028" font-family="Inter" font-size="14" font-weight="400" fill="#B8C2D9">All fees (RM49 School / RM99 Local / USD39 International) are per participant. Desktop PCs with Unity are provided on campus.</text>
+  <text x="108" y="1052" font-family="Inter" font-size="14" font-weight="400" fill="#B8C2D9">Free rescheduling up to 7 days prior. PIC: Mr. Muhammad Fakri Othman (07-9508974 / fakri@uthm.edu.my).</text>
+  <rect x="1084" y="1118" width="280" height="48" fill="#0F1114"/>
+  <rect x="1080" y="1114" width="280" height="48" fill="#2665CB" stroke="#0F1114" stroke-width="2"/>
+  <text x="1220.0" y="1144.0" font-family="Inter" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">Proceed to Choose Session →</text>
+  <g id="Footer">
+  <rect x="0" y="1250" width="1440" height="110" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <g id="Logo" transform="translate(80,1276)">
+    <g transform="scale(2.3)"><g fill="#050A3C" transform="translate(0,2)"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#0A2769" transform="translate(0,1)"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#2665CB"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#81A1D7"><rect x="2" y="2" width="8" height="1"/><rect x="1" y="4" width="1" height="6"/><rect x="6" y="7" width="5" height="1"/></g><g fill="#E6D071"><rect x="13" y="1" width="1" height="3"/><rect x="12" y="2" width="3" height="1"/></g></g>
+  <text x="48" y="22" font-family="Pixelify Sans" font-size="24" font-weight="700" fill="#FFFFFF">GameCraft</text>
+  <text x="48" y="36" font-family="Pixelify Sans" font-size="10" font-weight="600" fill="#B8C2D9">EDUTOURISM @ UTHM</text>
+  </g>
+  <text x="320" y="1300" font-family="Inter" font-size="14" font-weight="500" fill="#B8C2D9">IsianPadu Studio, FSKTM, UTHM · Mon–Tue, 9.00 AM – 5.00 PM</text>
+  <text x="320" y="1324" font-family="Inter" font-size="14" font-weight="500" fill="#E6D071">PIC: Mr. Muhammad Fakri Othman (07-9508974 / fakri@uthm.edu.my)</text>
+  <rect x="1010" y="1290" width="84" height="28" fill="#393838"/>
+  <text x="1052.0" y="1309" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">SDG 11</text>
+  <rect x="1104" y="1290" width="84" height="28" fill="#393838"/>
+  <text x="1146.0" y="1309" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">SDG 12</text>
+  <rect x="1198" y="1290" width="84" height="28" fill="#336F1F"/>
+  <text x="1240.0" y="1309" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">SDG 13</text>
+  <rect x="1292" y="1290" width="84" height="28" fill="#336F1F"/>
+  <text x="1334.0" y="1309" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">SDG 15</text>
+  </g>
+</svg>

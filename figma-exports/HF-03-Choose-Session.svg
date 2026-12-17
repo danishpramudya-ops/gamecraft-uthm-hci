@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1024" viewBox="0 0 1440 1024" fill="none">
+  <title>HF-03 · Choose Session</title>
+  <rect x="0" y="0" width="1440" height="1024" fill="#0F1114"/>
+  <g id="Navbar">
+  <rect x="0" y="0" width="1440" height="80" fill="#0F1114" stroke="#413E3B" stroke-width="2"/>
+  <g id="Logo" transform="translate(80,20)">
+    <g transform="scale(2.3)"><g fill="#050A3C" transform="translate(0,2)"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#0A2769" transform="translate(0,1)"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#2665CB"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#81A1D7"><rect x="2" y="2" width="8" height="1"/><rect x="1" y="4" width="1" height="6"/><rect x="6" y="7" width="5" height="1"/></g><g fill="#E6D071"><rect x="13" y="1" width="1" height="3"/><rect x="12" y="2" width="3" height="1"/></g></g>
+  <text x="48" y="22" font-family="Pixelify Sans" font-size="24" font-weight="700" fill="#FFFFFF">GameCraft</text>
+  <text x="48" y="36" font-family="Pixelify Sans" font-size="10" font-weight="600" fill="#B8C2D9">EDUTOURISM @ UTHM</text>
+  </g>
+  <text x="520" y="45" font-family="Inter" font-size="15" font-weight="600" fill="#B8C2D9">Home</text>
+  <text x="620" y="45" font-family="Inter" font-size="15" font-weight="600" fill="#B8C2D9">Programme</text>
+  <rect x="731" y="22" width="100" height="36" fill="#1A1A23" stroke="#E6D071" stroke-width="2"/>
+  <text x="745" y="45" font-family="Inter" font-size="15" font-weight="600" fill="#E6D071">Sessions</text>
+  <text x="855" y="45" font-family="Inter" font-size="15" font-weight="600" fill="#B8C2D9">Organiser</text>
+  <text x="970" y="45" font-family="Inter" font-size="15" font-weight="600" fill="#B8C2D9">User Flow</text>
+  <rect x="1200" y="22" width="164" height="44" fill="#0F1114"/>
+  <rect x="1196" y="18" width="164" height="44" fill="#2665CB" stroke="#0F1114" stroke-width="2"/>
+  <text x="1278.0" y="46.0" font-family="Inter" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">Book a seat →</text>
+  </g>
+  <g id="Stepper">
+  <rect x="80" y="108" width="246" height="54" fill="#1A1A23" stroke="#E6D071" stroke-width="2"/>
+  <rect x="92" y="121" width="28" height="28" fill="#E6D071"/>
+  <text x="106" y="140" font-family="Pixelify Sans" font-size="14" font-weight="700" fill="#0F1114" text-anchor="middle">01</text>
+  <text x="130" y="140" font-family="Inter" font-size="14" font-weight="600" fill="#FFFFFF">Choose Session</text>
+  <rect x="338" y="108" width="246" height="54" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <rect x="350" y="121" width="28" height="28" fill="#393838"/>
+  <text x="364" y="140" font-family="Pixelify Sans" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">02</text>
+  <text x="388" y="140" font-family="Inter" font-size="14" font-weight="600" fill="#B8C2D9">Participants</text>
+  <rect x="596" y="108" width="246" height="54" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <rect x="608" y="121" width="28" height="28" fill="#393838"/>
+  <text x="622" y="140" font-family="Pixelify Sans" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">03</text>
+  <text x="646" y="140" font-family="Inter" font-size="14" font-weight="600" fill="#B8C2D9">Details</text>
+  <rect x="854" y="108" width="246" height="54" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <rect x="866" y="121" width="28" height="28" fill="#393838"/>
+  <text x="880" y="140" font-family="Pixelify Sans" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">04</text>
+  <text x="904" y="140" font-family="Inter" font-size="14" font-weight="600" fill="#B8C2D9">Review</text>
+  <rect x="1112" y="108" width="246" height="54" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <rect x="1124" y="121" width="28" height="28" fill="#393838"/>
+  <text x="1138" y="140" font-family="Pixelify Sans" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">05</text>
+  <text x="1162" y="140" font-family="Inter" font-size="14" font-weight="600" fill="#B8C2D9">Payment</text>
+  </g>
+  <text x="80" y="220" font-family="Pixelify Sans" font-size="15" font-weight="600" fill="#E6D071">STEP 1 OF 5 · SESSION SCHEDULE</text>
+  <text x="80" y="268" font-family="Pixelify Sans" font-size="40" font-weight="700" fill="#FFFFFF">Choose your session</text>
+  <text x="80" y="300" font-family="Inter" font-size="15" font-weight="400" fill="#B8C2D9">Select an available Monday–Tuesday workshop at IsianPadu Studio, FSKTM (9.00 AM – 5.00 PM).</text>
+  <rect x="85" y="341" width="860" height="88" fill="#E6D071"/>
+  <rect x="80" y="336" width="860" height="88" fill="#212026" stroke="#E6D071" stroke-width="2"/>
+  <rect x="100" y="368.0" width="24" height="24" fill="#E6D071" stroke="#E6D071" stroke-width="2"/>
+  <text x="112" y="385.0" font-family="Inter" font-size="15" font-weight="700" fill="#0F1114" text-anchor="middle">✓</text>
+  <text x="142" y="372" font-family="Inter" font-size="17" font-weight="600" fill="#FFFFFF">Mon 18 – Tue 19 Jan 2027</text>
+  <text x="142" y="396" font-family="Inter" font-size="13" font-weight="400" fill="#B8C2D9">9.00 AM – 5.00 PM · IsianPadu Studio, FSKTM · 16/30 filled</text>
+  <rect x="779" y="354" width="141" height="28" fill="#336F1F"/>
+  <text x="849.5" y="373" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">14 SEATS LEFT</text>
+  <rect x="85" y="449" width="860" height="88" fill="#0F1114"/>
+  <rect x="80" y="444" width="860" height="88" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <rect x="100" y="476.0" width="24" height="24" fill="#0F1114" stroke="#413E3B" stroke-width="2"/>
+  <text x="142" y="480" font-family="Inter" font-size="17" font-weight="600" fill="#FFFFFF">Mon 1 – Tue 2 Feb 2027</text>
+  <text x="142" y="504" font-family="Inter" font-size="13" font-weight="400" fill="#B8C2D9">9.00 AM – 5.00 PM · IsianPadu Studio, FSKTM · 26/30 filled</text>
+  <rect x="788" y="462" width="132" height="28" fill="#E6D071"/>
+  <text x="854.0" y="481" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#0F1114" text-anchor="middle">4 SEATS LEFT</text>
+  <rect x="85" y="557" width="860" height="88" fill="#0F1114"/>
+  <rect x="80" y="552" width="860" height="88" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <rect x="100" y="584.0" width="24" height="24" fill="#0F1114" stroke="#413E3B" stroke-width="2"/>
+  <text x="142" y="588" font-family="Inter" font-size="17" font-weight="600" fill="#FFFFFF">Mon 15 – Tue 16 Feb 2027</text>
+  <text x="142" y="612" font-family="Inter" font-size="13" font-weight="400" fill="#B8C2D9">30/30 filled · Waitlist via fakri@uthm.edu.my</text>
+  <rect x="788" y="570" width="132" height="28" fill="#B33F2E"/>
+  <text x="854.0" y="589" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">SESSION FULL</text>
+  <rect x="85" y="665" width="860" height="88" fill="#0F1114"/>
+  <rect x="80" y="660" width="860" height="88" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <rect x="100" y="692.0" width="24" height="24" fill="#0F1114" stroke="#413E3B" stroke-width="2"/>
+  <text x="142" y="696" font-family="Inter" font-size="17" font-weight="600" fill="#FFFFFF">Mon 1 – Tue 2 Mar 2027</text>
+  <text x="142" y="720" font-family="Inter" font-size="13" font-weight="400" fill="#B8C2D9">9.00 AM – 5.00 PM · IsianPadu Studio, FSKTM · 8/30 filled</text>
+  <rect x="779" y="678" width="141" height="28" fill="#336F1F"/>
+  <text x="849.5" y="697" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">22 SEATS LEFT</text>
+  <g id="BookingSummary">
+  <rect x="984" y="200" width="380" height="446" fill="#0F1114"/>
+  <rect x="980" y="196" width="380" height="446" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <text x="1004" y="234" font-family="Pixelify Sans" font-size="15" font-weight="600" fill="#E6D071">BOOKING SUMMARY</text>
+  <rect x="1210" y="214" width="132" height="28" fill="#0F1114" stroke="#E6D071" stroke-width="2"/>
+  <text x="1276.0" y="233" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#E6D071" text-anchor="middle">SCHOOL GROUP</text>
+  <text x="1004" y="280" font-family="Inter" font-size="14" font-weight="400" fill="#B8C2D9">Workshop</text>
+  <text x="1336" y="280" font-family="Inter" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="end">GameCraft · Unity 2-Day</text>
+  <text x="1004" y="314" font-family="Inter" font-size="14" font-weight="400" fill="#B8C2D9">Session</text>
+  <text x="1336" y="314" font-family="Inter" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="end">Mon 18 – Tue 19 Jan 2027</text>
+  <text x="1004" y="348" font-family="Inter" font-size="14" font-weight="400" fill="#B8C2D9">Venue</text>
+  <text x="1336" y="348" font-family="Inter" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="end">IsianPadu Studio, FSKTM</text>
+  <text x="1004" y="382" font-family="Inter" font-size="14" font-weight="400" fill="#B8C2D9">Category</text>
+  <text x="1336" y="382" font-family="Inter" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="end">School (RM49 / pax)</text>
+  <text x="1004" y="416" font-family="Inter" font-size="14" font-weight="400" fill="#B8C2D9">Participants</text>
+  <text x="1336" y="416" font-family="Inter" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="end">5 seats (14 left)</text>
+  <text x="1004" y="450" font-family="Inter" font-size="14" font-weight="400" fill="#B8C2D9">Lab &amp; Cert</text>
+  <text x="1336" y="450" font-family="Inter" font-size="14" font-weight="600" fill="#93BB7D" text-anchor="end">Included</text>
+  <line x1="1004" y1="490" x2="1336" y2="490" stroke="#E6D071" stroke-width="2"/>
+  <text x="1004" y="528" font-family="Inter" font-size="14" font-weight="600" fill="#B8C2D9">Estimated Total</text>
+  <text x="1336" y="532" font-family="Pixelify Sans" font-size="32" font-weight="700" fill="#E6D071" text-anchor="end">RM245</text>
+  <rect x="1008" y="562" width="332" height="48" fill="#0F1114"/>
+  <rect x="1004" y="558" width="332" height="48" fill="#2665CB" stroke="#0F1114" stroke-width="2"/>
+  <text x="1170.0" y="588.0" font-family="Inter" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">Continue to Participants →</text>
+  <text x="1004" y="626" font-family="Inter" font-size="12" font-weight="400" fill="#B8C2D9">Free reschedule up to 7 days before session.</text>
+  </g>
+  <g id="Footer">
+  <rect x="0" y="914" width="1440" height="110" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <g id="Logo" transform="translate(80,940)">
+    <g transform="scale(2.3)"><g fill="#050A3C" transform="translate(0,2)"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#0A2769" transform="translate(0,1)"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#2665CB"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#81A1D7"><rect x="2" y="2" width="8" height="1"/><rect x="1" y="4" width="1" height="6"/><rect x="6" y="7" width="5" height="1"/></g><g fill="#E6D071"><rect x="13" y="1" width="1" height="3"/><rect x="12" y="2" width="3" height="1"/></g></g>
+  <text x="48" y="22" font-family="Pixelify Sans" font-size="24" font-weight="700" fill="#FFFFFF">GameCraft</text>
+  <text x="48" y="36" font-family="Pixelify Sans" font-size="10" font-weight="600" fill="#B8C2D9">EDUTOURISM @ UTHM</text>
+  </g>
+  <text x="320" y="964" font-family="Inter" font-size="14" font-weight="500" fill="#B8C2D9">IsianPadu Studio, FSKTM, UTHM · Mon–Tue, 9.00 AM – 5.00 PM</text>
+  <text x="320" y="988" font-family="Inter" font-size="14" font-weight="500" fill="#E6D071">PIC: Mr. Muhammad Fakri Othman (07-9508974 / fakri@uthm.edu.my)</text>
+  <rect x="1010" y="954" width="84" height="28" fill="#393838"/>
+  <text x="1052.0" y="973" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">SDG 11</text>
+  <rect x="1104" y="954" width="84" height="28" fill="#393838"/>
+  <text x="1146.0" y="973" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">SDG 12</text>
+  <rect x="1198" y="954" width="84" height="28" fill="#336F1F"/>
+  <text x="1240.0" y="973" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">SDG 13</text>
+  <rect x="1292" y="954" width="84" height="28" fill="#336F1F"/>
+  <text x="1334.0" y="973" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">SDG 15</text>
+  </g>
+</svg>

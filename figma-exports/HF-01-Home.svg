@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1760" viewBox="0 0 1440 1760" fill="none">
+  <title>HF-01 · Home</title>
+  <rect x="0" y="0" width="1440" height="1760" fill="#0F1114"/>
+  <g id="Navbar">
+  <rect x="0" y="0" width="1440" height="80" fill="#0F1114" stroke="#413E3B" stroke-width="2"/>
+  <g id="Logo" transform="translate(80,20)">
+    <g transform="scale(2.3)"><g fill="#050A3C" transform="translate(0,2)"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#0A2769" transform="translate(0,1)"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#2665CB"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#81A1D7"><rect x="2" y="2" width="8" height="1"/><rect x="1" y="4" width="1" height="6"/><rect x="6" y="7" width="5" height="1"/></g><g fill="#E6D071"><rect x="13" y="1" width="1" height="3"/><rect x="12" y="2" width="3" height="1"/></g></g>
+  <text x="48" y="22" font-family="Pixelify Sans" font-size="24" font-weight="700" fill="#FFFFFF">GameCraft</text>
+  <text x="48" y="36" font-family="Pixelify Sans" font-size="10" font-weight="600" fill="#B8C2D9">EDUTOURISM @ UTHM</text>
+  </g>
+  <rect x="506" y="22" width="64" height="36" fill="#1A1A23" stroke="#E6D071" stroke-width="2"/>
+  <text x="520" y="45" font-family="Inter" font-size="15" font-weight="600" fill="#E6D071">Home</text>
+  <text x="620" y="45" font-family="Inter" font-size="15" font-weight="600" fill="#B8C2D9">Programme</text>
+  <text x="745" y="45" font-family="Inter" font-size="15" font-weight="600" fill="#B8C2D9">Sessions</text>
+  <text x="855" y="45" font-family="Inter" font-size="15" font-weight="600" fill="#B8C2D9">Organiser</text>
+  <text x="970" y="45" font-family="Inter" font-size="15" font-weight="600" fill="#B8C2D9">User Flow</text>
+  <rect x="1200" y="22" width="164" height="44" fill="#0F1114"/>
+  <rect x="1196" y="18" width="164" height="44" fill="#2665CB" stroke="#0F1114" stroke-width="2"/>
+  <text x="1278.0" y="46.0" font-family="Inter" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">Book a seat →</text>
+  </g>
+  <rect x="0" y="80" width="1440" height="560" fill="#27221F" stroke="#413E3B" stroke-width="2"/>
+  <line x1="64" y1="80" x2="64" y2="640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="128" y1="80" x2="128" y2="640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="192" y1="80" x2="192" y2="640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="256" y1="80" x2="256" y2="640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="320" y1="80" x2="320" y2="640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="384" y1="80" x2="384" y2="640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="448" y1="80" x2="448" y2="640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="512" y1="80" x2="512" y2="640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="576" y1="80" x2="576" y2="640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="640" y1="80" x2="640" y2="640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="704" y1="80" x2="704" y2="640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="768" y1="80" x2="768" y2="640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="832" y1="80" x2="832" y2="640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="896" y1="80" x2="896" y2="640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="960" y1="80" x2="960" y2="640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1024" y1="80" x2="1024" y2="640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1088" y1="80" x2="1088" y2="640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1152" y1="80" x2="1152" y2="640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1216" y1="80" x2="1216" y2="640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1280" y1="80" x2="1280" y2="640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1344" y1="80" x2="1344" y2="640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1408" y1="80" x2="1408" y2="640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="144" x2="1440" y2="144" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="208" x2="1440" y2="208" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="272" x2="1440" y2="272" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="336" x2="1440" y2="336" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="400" x2="1440" y2="400" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="464" x2="1440" y2="464" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="528" x2="1440" y2="528" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="592" x2="1440" y2="592" stroke="#2E281E" stroke-width="1"/>
+  <rect x="80" y="132" width="177" height="28" fill="#E6D071"/>
+  <text x="168.5" y="151" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#0F1114" text-anchor="middle">EDUTOURISM @ UTHM</text>
+  <rect x="267" y="132" width="177" height="28" fill="#336F1F"/>
+  <text x="355.5" y="151" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">SEATS OPEN · 2027</text>
+  <text x="80" y="232" font-family="Pixelify Sans" font-size="62" font-weight="700" fill="#FFFFFF">From player to</text>
+  <text x="80" y="300" font-family="Pixelify Sans" font-size="62" font-weight="700" fill="#E6D071">creator.</text>
+  <text x="80" y="348" font-family="Inter" font-size="18" font-weight="400" fill="#B8C2D9">A two-day, hands-on Unity workshop at IsianPadu Studio, FSKTM</text>
+  <text x="80" y="376" font-family="Inter" font-size="18" font-weight="400" fill="#B8C2D9">where beginners build their very first playable game prototype.</text>
+  <rect x="84" y="416" width="186" height="48" fill="#0F1114"/>
+  <rect x="80" y="412" width="186" height="48" fill="#2665CB" stroke="#0F1114" stroke-width="2"/>
+  <text x="173.0" y="442.0" font-family="Inter" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">Book a seat →</text>
+  <rect x="286" y="416" width="224" height="48" fill="#0F1114"/>
+  <rect x="282" y="412" width="224" height="48" fill="#E6D071" stroke="#0F1114" stroke-width="2"/>
+  <text x="394.0" y="442.0" font-family="Inter" font-size="15" font-weight="600" fill="#0F1114" text-anchor="middle">Explore programme</text>
+  <rect x="80" y="492" width="192" height="42" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <text x="96" y="518" font-family="Inter" font-size="13" font-weight="500" fill="#FFFFFF">Monday – Tuesday</text>
+  <rect x="284" y="492" width="192" height="42" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <text x="300" y="518" font-family="Inter" font-size="13" font-weight="500" fill="#FFFFFF">9.00 AM – 5.00 PM</text>
+  <rect x="488" y="492" width="192" height="42" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <text x="504" y="518" font-family="Inter" font-size="13" font-weight="500" fill="#FFFFFF">IsianPadu Studio, FSKTM</text>
+  <rect x="796" y="158" width="570" height="396" fill="#E6D071"/>
+  <rect x="790" y="152" width="570" height="396" fill="#0F1114" stroke="#413E3B" stroke-width="2"/>
+  <rect x="790" y="152" width="570" height="40" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <text x="808" y="177" font-family="Pixelify Sans" font-size="14" font-weight="600" fill="#B8C2D9">GameCraft_Prototype.unity — Scene</text>
+  <rect x="1172" y="192" width="188" height="356" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <text x="1188" y="222" font-family="Pixelify Sans" font-size="14" font-weight="600" fill="#E6D071">INSPECTOR</text>
+  <rect x="1188" y="238" width="156" height="30" fill="#0F1114" stroke="#413E3B" stroke-width="1"/>
+  <text x="1198" y="258" font-family="Inter" font-size="12" font-weight="600" fill="#FFFFFF">Engine: Unity 2026</text>
+  <rect x="1188" y="276" width="156" height="30" fill="#0F1114" stroke="#413E3B" stroke-width="1"/>
+  <text x="1198" y="296" font-family="Inter" font-size="12" font-weight="600" fill="#FFFFFF">Duration: 2 Days</text>
+  <rect x="1188" y="314" width="156" height="30" fill="#0F1114" stroke="#413E3B" stroke-width="1"/>
+  <text x="1198" y="334" font-family="Inter" font-size="12" font-weight="600" fill="#E6D071">School: RM49</text>
+  <rect x="1188" y="352" width="156" height="30" fill="#0F1114" stroke="#413E3B" stroke-width="1"/>
+  <text x="1198" y="372" font-family="Inter" font-size="12" font-weight="600" fill="#FFFFFF">Local: RM99</text>
+  <rect x="1188" y="390" width="156" height="30" fill="#0F1114" stroke="#413E3B" stroke-width="1"/>
+  <text x="1198" y="410" font-family="Inter" font-size="12" font-weight="600" fill="#FFFFFF">Int'l: USD39</text>
+  <rect x="1188" y="428" width="156" height="30" fill="#0F1114" stroke="#413E3B" stroke-width="1"/>
+  <text x="1198" y="448" font-family="Inter" font-size="12" font-weight="600" fill="#FFFFFF">Cert: Included</text>
+  <rect x="810" y="470" width="340" height="32" fill="#27221F"/>
+  <rect x="810" y="462" width="340" height="10" fill="#509630"/>
+  <rect x="910" y="392" width="96" height="14" fill="#509630"/>
+  <rect x="1025" y="338" width="106" height="14" fill="#509630"/>
+  <text x="80" y="704" font-family="Pixelify Sans" font-size="16" font-weight="600" fill="#E6D071">4-STEP WORKSHOP PIPELINE</text>
+  <text x="80" y="748" font-family="Pixelify Sans" font-size="34" font-weight="700" fill="#FFFFFF">What you'll build</text>
+  <rect x="84" y="780" width="304" height="196" fill="#0F1114"/>
+  <rect x="80" y="776" width="304" height="196" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <rect x="100" y="796" width="96" height="28" fill="#393838"/>
+  <text x="148.0" y="815" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">LEVEL 01</text>
+  <text x="100" y="864" font-family="Pixelify Sans" font-size="22" font-weight="600" fill="#FFFFFF">Unity Editor &amp; Learn</text>
+  <text x="100" y="898" font-family="Inter" font-size="14" font-weight="400" fill="#B8C2D9">Navigate Unity &amp; guided tutorials</text>
+  <rect x="408" y="780" width="304" height="196" fill="#0F1114"/>
+  <rect x="404" y="776" width="304" height="196" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <rect x="424" y="796" width="96" height="28" fill="#393838"/>
+  <text x="472.0" y="815" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">LEVEL 02</text>
+  <text x="424" y="864" font-family="Pixelify Sans" font-size="22" font-weight="600" fill="#FFFFFF">Build Game Objects</text>
+  <text x="424" y="898" font-family="Inter" font-size="14" font-weight="400" fill="#B8C2D9">Assemble scenes &amp; prefabs</text>
+  <rect x="732" y="780" width="304" height="196" fill="#0F1114"/>
+  <rect x="728" y="776" width="304" height="196" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <rect x="748" y="796" width="96" height="28" fill="#393838"/>
+  <text x="796.0" y="815" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">LEVEL 03</text>
+  <text x="748" y="864" font-family="Pixelify Sans" font-size="22" font-weight="600" fill="#FFFFFF">Make it move</text>
+  <text x="748" y="898" font-family="Inter" font-size="14" font-weight="400" fill="#B8C2D9">Script character controls in C#</text>
+  <rect x="1056" y="780" width="304" height="196" fill="#0F1114"/>
+  <rect x="1052" y="776" width="304" height="196" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <rect x="1072" y="796" width="96" height="28" fill="#393838"/>
+  <text x="1120.0" y="815" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">LEVEL 04</text>
+  <text x="1072" y="864" font-family="Pixelify Sans" font-size="22" font-weight="600" fill="#FFFFFF">Assets &amp; Prototype</text>
+  <text x="1072" y="898" font-family="Inter" font-size="14" font-weight="400" fill="#B8C2D9">Polish playable game prototype</text>
+  <rect x="0" y="1020" width="1440" height="620" fill="#27221F" stroke="#413E3B" stroke-width="2"/>
+  <line x1="64" y1="1020" x2="64" y2="1640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="128" y1="1020" x2="128" y2="1640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="192" y1="1020" x2="192" y2="1640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="256" y1="1020" x2="256" y2="1640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="320" y1="1020" x2="320" y2="1640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="384" y1="1020" x2="384" y2="1640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="448" y1="1020" x2="448" y2="1640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="512" y1="1020" x2="512" y2="1640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="576" y1="1020" x2="576" y2="1640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="640" y1="1020" x2="640" y2="1640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="704" y1="1020" x2="704" y2="1640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="768" y1="1020" x2="768" y2="1640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="832" y1="1020" x2="832" y2="1640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="896" y1="1020" x2="896" y2="1640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="960" y1="1020" x2="960" y2="1640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1024" y1="1020" x2="1024" y2="1640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1088" y1="1020" x2="1088" y2="1640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1152" y1="1020" x2="1152" y2="1640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1216" y1="1020" x2="1216" y2="1640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1280" y1="1020" x2="1280" y2="1640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1344" y1="1020" x2="1344" y2="1640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="1408" y1="1020" x2="1408" y2="1640" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="1084" x2="1440" y2="1084" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="1148" x2="1440" y2="1148" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="1212" x2="1440" y2="1212" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="1276" x2="1440" y2="1276" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="1340" x2="1440" y2="1340" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="1404" x2="1440" y2="1404" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="1468" x2="1440" y2="1468" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="1532" x2="1440" y2="1532" stroke="#2E281E" stroke-width="1"/>
+  <line x1="0" y1="1596" x2="1440" y2="1596" stroke="#2E281E" stroke-width="1"/>
+  <text x="80" y="1084" font-family="Pixelify Sans" font-size="16" font-weight="600" fill="#E6D071">CLEAR PER-PARTICIPANT PRICING</text>
+  <text x="80" y="1126" font-family="Pixelify Sans" font-size="34" font-weight="700" fill="#FFFFFF">Choose the right participant category</text>
+  <rect x="86" y="1166" width="410" height="412" fill="#E6D071"/>
+  <rect x="80" y="1160" width="410" height="412" fill="#1A1A23" stroke="#E6D071" stroke-width="2"/>
+  <rect x="104" y="1184" width="168" height="28" fill="#E6D071"/>
+  <text x="188.0" y="1203" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#0F1114" text-anchor="middle">BEST FOR SCHOOLS</text>
+  <text x="104" y="1254" font-family="Pixelify Sans" font-size="26" font-weight="600" fill="#FFFFFF">School Student</text>
+  <text x="104" y="1318" font-family="Pixelify Sans" font-size="48" font-weight="700" fill="#E6D071">RM49</text>
+  <text x="104" y="1344" font-family="Inter" font-size="13" font-weight="500" fill="#B8C2D9">per participant · 2 full days</text>
+  <text x="104" y="1384" font-family="Inter" font-size="14" font-weight="400" fill="#B8C2D9">Primary &amp; secondary students (indiv / school group).</text>
+  <text x="104" y="1428" font-family="Inter" font-size="13" font-weight="500" fill="#93BB7D">✓ Campus Unity Editor  ·  ✓ Assets  ·  ✓ Cert</text>
+  <rect x="108" y="1496" width="362" height="48" fill="#0F1114"/>
+  <rect x="104" y="1492" width="362" height="48" fill="#E6D071" stroke="#0F1114" stroke-width="2"/>
+  <text x="285.0" y="1522.0" font-family="Inter" font-size="15" font-weight="600" fill="#0F1114" text-anchor="middle">Book School Student →</text>
+  <rect x="520" y="1166" width="410" height="412" fill="#0F1114"/>
+  <rect x="514" y="1160" width="410" height="412" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <rect x="538" y="1184" width="105" height="28" fill="#2665CB"/>
+  <text x="590.5" y="1203" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">MALAYSIAN</text>
+  <text x="538" y="1254" font-family="Pixelify Sans" font-size="26" font-weight="600" fill="#FFFFFF">Local Participant</text>
+  <text x="538" y="1318" font-family="Pixelify Sans" font-size="48" font-weight="700" fill="#E6D071">RM99</text>
+  <text x="538" y="1344" font-family="Inter" font-size="13" font-weight="500" fill="#B8C2D9">per participant · 2 full days</text>
+  <text x="538" y="1384" font-family="Inter" font-size="14" font-weight="400" fill="#B8C2D9">Malaysian citizens, university &amp; local residents 13+.</text>
+  <text x="538" y="1428" font-family="Inter" font-size="13" font-weight="500" fill="#93BB7D">✓ Campus Unity Editor  ·  ✓ Assets  ·  ✓ Cert</text>
+  <rect x="542" y="1496" width="362" height="48" fill="#0F1114"/>
+  <rect x="538" y="1492" width="362" height="48" fill="#2665CB" stroke="#0F1114" stroke-width="2"/>
+  <text x="719.0" y="1522.0" font-family="Inter" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">Book Local Participant →</text>
+  <rect x="954" y="1166" width="410" height="412" fill="#0F1114"/>
+  <rect x="948" y="1160" width="410" height="412" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <rect x="972" y="1184" width="114" height="28" fill="#0F1114" stroke="#E6D071" stroke-width="2"/>
+  <text x="1029.0" y="1203" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#E6D071" text-anchor="middle">EDUTOURISM</text>
+  <text x="972" y="1254" font-family="Pixelify Sans" font-size="26" font-weight="600" fill="#FFFFFF">International Visitor</text>
+  <text x="972" y="1318" font-family="Pixelify Sans" font-size="48" font-weight="700" fill="#E6D071">USD39</text>
+  <text x="972" y="1344" font-family="Inter" font-size="13" font-weight="500" fill="#B8C2D9">per participant · 2 full days</text>
+  <text x="972" y="1384" font-family="Inter" font-size="14" font-weight="400" fill="#B8C2D9">International EduTourism visitors &amp; exchange groups.</text>
+  <text x="972" y="1428" font-family="Inter" font-size="13" font-weight="500" fill="#93BB7D">✓ Campus Unity Editor  ·  ✓ Assets  ·  ✓ Cert</text>
+  <rect x="976" y="1496" width="362" height="48" fill="#0F1114"/>
+  <rect x="972" y="1492" width="362" height="48" fill="#2665CB" stroke="#0F1114" stroke-width="2"/>
+  <text x="1153.0" y="1522.0" font-family="Inter" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">Book International Visitor →</text>
+  <g id="Footer">
+  <rect x="0" y="1650" width="1440" height="110" fill="#1A1A23" stroke="#413E3B" stroke-width="2"/>
+  <g id="Logo" transform="translate(80,1676)">
+    <g transform="scale(2.3)"><g fill="#050A3C" transform="translate(0,2)"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#0A2769" transform="translate(0,1)"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#2665CB"><rect x="2" y="2" width="9" height="2"/><rect x="1" y="4" width="3" height="8"/><rect x="2" y="11" width="9" height="2"/><rect x="9" y="7" width="3" height="5"/><rect x="6" y="7" width="6" height="2"/></g><g fill="#81A1D7"><rect x="2" y="2" width="8" height="1"/><rect x="1" y="4" width="1" height="6"/><rect x="6" y="7" width="5" height="1"/></g><g fill="#E6D071"><rect x="13" y="1" width="1" height="3"/><rect x="12" y="2" width="3" height="1"/></g></g>
+  <text x="48" y="22" font-family="Pixelify Sans" font-size="24" font-weight="700" fill="#FFFFFF">GameCraft</text>
+  <text x="48" y="36" font-family="Pixelify Sans" font-size="10" font-weight="600" fill="#B8C2D9">EDUTOURISM @ UTHM</text>
+  </g>
+  <text x="320" y="1700" font-family="Inter" font-size="14" font-weight="500" fill="#B8C2D9">IsianPadu Studio, FSKTM, UTHM · Mon–Tue, 9.00 AM – 5.00 PM</text>
+  <text x="320" y="1724" font-family="Inter" font-size="14" font-weight="500" fill="#E6D071">PIC: Mr. Muhammad Fakri Othman (07-9508974 / fakri@uthm.edu.my)</text>
+  <rect x="1010" y="1690" width="84" height="28" fill="#393838"/>
+  <text x="1052.0" y="1709" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">SDG 11</text>
+  <rect x="1104" y="1690" width="84" height="28" fill="#393838"/>
+  <text x="1146.0" y="1709" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">SDG 12</text>
+  <rect x="1198" y="1690" width="84" height="28" fill="#336F1F"/>
+  <text x="1240.0" y="1709" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">SDG 13</text>
+  <rect x="1292" y="1690" width="84" height="28" fill="#336F1F"/>
+  <text x="1334.0" y="1709" font-family="Pixelify Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">SDG 15</text>
+  </g>
+</svg>

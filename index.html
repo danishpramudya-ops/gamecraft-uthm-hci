@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GameCraft — EduTourism @ UTHM | Unity Workshop &amp; Booking Prototype</title>
+  <meta name="description" content="GameCraft: A Beginner's Journey into Unity Development — EduTourism @ UTHM official workshop promotion, registration, and simulated booking prototype." />
+  <link rel="stylesheet" href="design-system/tokens.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="gc-shell" id="app-shell">
+    <!-- Persistent Top Navigation -->
+    <header class="gc-nav" role="banner">
+      <div class="gc-container gc-nav-inner">
+        <button class="gc-logo-btn" type="button" data-nav="hf01" aria-label="GameCraft Home">
+          <span id="nav-logo-mark"></span>
+          <span class="gc-logo-wordmark">
+            <span class="gc-logo-title">Game<span>Craft</span></span>
+            <span class="gc-logo-sub">EDUTOURISM @ <strong>UTHM</strong></span>
+          </span>
+        </button>
+
+        <nav class="gc-nav-links" aria-label="Main navigation">
+          <button class="gc-nav-link" type="button" data-nav="hf01">Home</button>
+          <button class="gc-nav-link" type="button" data-nav="hf02">Programme</button>
+          <button class="gc-nav-link" type="button" data-nav="hf03">Sessions</button>
+          <button class="gc-nav-link" type="button" data-nav="hf10">Organiser</button>
+          <a class="gc-nav-link" href="userflow.html">User Flow</a>
+        </nav>
+
+        <div class="gc-nav-actions">
+          <button class="gc-btn gc-btn-primary gc-btn-sm" type="button" data-nav="hf03" id="nav-book-cta">
+            <span>Book a seat</span>
+            <span data-icon="arrow-right"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Dynamic Screen Outlet -->
+    <main id="app-main" role="main" aria-live="polite"></main>
+
+    <!-- Persistent Footer -->
+    <footer class="gc-footer" role="contentinfo">
+      <div class="gc-container gc-footer-grid">
+        <div class="gc-stack-sm">
+          <div class="gc-row">
+            <span id="footer-logo-mark"></span>
+            <div class="gc-logo-wordmark">
+              <span class="gc-logo-title">Game<span>Craft</span></span>
+              <span class="gc-logo-sub">EDUTOURISM @ <strong>UTHM</strong></span>
+            </div>
+          </div>
+          <p class="gc-caption gc-muted" style="max-width: 380px; margin-top: 8px;">
+            A two-day, hands-on Unity development workshop by Universiti Tun Hussein Onn Malaysia (UTHM) EduTourism. Transition from player to creator at IsianPadu Studio, FSKTM.
+          </p>
+          <div class="gc-row" style="margin-top: 8px;">
+            <span class="gc-badge gc-badge-neutral">SDG 11</span>
+            <span class="gc-badge gc-badge-neutral">SDG 12</span>
+            <span class="gc-badge gc-badge-green">SDG 13</span>
+            <span class="gc-badge gc-badge-green">SDG 15</span>
+          </div>
+        </div>
+
+        <div class="gc-stack-sm">
+          <div class="gc-label-px gc-gold">Quick Navigation</div>
+          <button class="gc-nav-link" style="padding: 4px 0;" type="button" data-nav="hf01">HF-01 · Home</button>
+          <button class="gc-nav-link" style="padding: 4px 0;" type="button" data-nav="hf02">HF-02 · Programme Details</button>
+          <button class="gc-nav-link" style="padding: 4px 0;" type="button" data-nav="hf03">HF-03 · Choose Session</button>
+          <button class="gc-nav-link" style="padding: 4px 0;" type="button" data-nav="hf10">HF-10 · Organiser Dashboard</button>
+          <a class="gc-nav-link" style="padding: 4px 0; color: var(--gc-gold-400);" href="userflow.html">UF-1 &amp; UF-2 · User Flow &amp; Sitemap →</a>
+        </div>
+
+        <div class="gc-stack-sm">
+          <div class="gc-label-px gc-gold">Person in Charge (FSKTM)</div>
+          <div class="gc-body-strong">Mr. Muhammad Fakri Othman</div>
+          <div class="gc-caption gc-muted">IsianPadu Studio, FSKTM, UTHM</div>
+          <div class="gc-caption gc-muted">Tel: 07-9508974</div>
+          <div class="gc-caption gc-gold">fakri@uthm.edu.my</div>
+          <p class="gc-caption gc-muted" style="margin-top: 10px;">
+            BIC22003 HCI Group Project Prototype · Simulated payment &amp; sample sessions for usability testing.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- HCI Prototype Screen Switcher Dock (Collapsible Demo / SUS Testing Helper) -->
+  <aside class="gc-proto-dock" id="proto-dock" aria-label="HCI Prototype Controls">
+    <button class="gc-proto-mini" type="button" id="proto-toggle-btn" title="Collapse or expand prototype bar">HCI Bar ▾</button>
+    <div class="gc-row gc-proto-body" style="gap:8px;">
+      <select class="gc-proto-select" id="proto-screen-select" aria-label="Jump to Hi-Fi Screen">
+        <option value="hf01">HF-01 · Home</option>
+        <option value="hf02">HF-02 · Programme Details</option>
+        <option value="hf03">HF-03 · Choose Session</option>
+        <option value="hf04">HF-04 · Participants &amp; Category</option>
+        <option value="hf05">HF-05 · Registration Details</option>
+        <option value="hf06">HF-06 · Review Booking</option>
+        <option value="hf07">HF-07 · Payment</option>
+        <option value="hf08">HF-08 · Payment Status</option>
+        <option value="hf09">HF-09 · Booking Confirmation</option>
+        <option value="hf10">HF-10 · Organiser Dashboard</option>
+      </select>
+      <button class="gc-proto-mini" type="button" id="proto-map-btn" title="View all 10 screens overview">Flow Map</button>
+      <button class="gc-proto-mini" type="button" id="proto-reset-btn" title="Reset prototype state for next SUS tester">Reset</button>
+    </div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
